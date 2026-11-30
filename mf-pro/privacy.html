@@ -14,7 +14,7 @@
 </head>
 <body>
 <h1>Política de Privacidade - MF Pro</h1>
-<p><strong>Última atualização:</strong> 20 de novembro de 2026</p>
+<p><strong>Última atualização:</strong> 30 de novembro de 2026</p>
 
 <p>O MF Pro ("o aplicativo", "nós") é um aplicativo de gestão financeira pessoal para Android. Esta Política de Privacidade explica quais dados o aplicativo acessa, como são usados e como são protegidos.</p>
 
@@ -29,6 +29,7 @@
   <li>Criar, atualizar, ler e apagar apenas os arquivos de backup que o próprio aplicativo cria nessas pastas.</li>
 </ul>
 <p>O backup é modular: finanças, senhas, notas, grupos e configurações ficam em arquivos separados na subpasta "Modulos", e todos os arquivos da aba Arquivos ficam juntos em um único arquivo compactado (zip) na subpasta "Arquivos", que na restauração recoloca todos os documentos de uma vez. A cada envio, o aplicativo reenvia somente as partes que mudaram (o zip dos arquivos só sobe de novo quando algum arquivo muda). Quando você apaga um arquivo no aplicativo, a cópia correspondente também é apagada do seu Google Drive no envio seguinte. A restauração é sempre completa: o aplicativo baixa todas as partes e restaura tudo de uma vez.</p>
+<p>O backup automático na nuvem é opcional e você escolhe quando ele roda: ao abrir o aplicativo, ao fechar o aplicativo (quando ele vai para o segundo plano), diariamente, semanalmente ou só manualmente, pelo botão "Backup agora". Em qualquer opção, o envio vai somente para a sua própria conta do Google Drive.</p>
 <p>Se você configurou chaves de API do recurso de inteligência artificial (seção 6), todos os perfis de chave cadastrados também são enviados ao backup, na subpasta "Chaves", <strong>em texto limpo, sem criptografia</strong>, mesmo que o restante do backup tenha senha. Quem tiver acesso à sua conta do Google poderá ver essas chaves. Se preferir, não configure a IA, ou apague as chaves nas opções do aplicativo e o arquivo da subpasta "Chaves" no Google Drive.</p>
 <p>Esse escopo <strong>não dá ao MF Pro acesso</strong> a nenhum outro arquivo, pasta ou conteúdo já existente na sua conta do Google Drive. O aplicativo não consegue visualizar, listar ou modificar arquivos que você ou outros aplicativos tenham criado fora dessa pasta de backup.</p>
 <p>Os arquivos de backup contêm os dados financeiros, senhas do cofre, notas e arquivos que você cadastrou no aplicativo, podendo ser opcionalmente protegidos por senha definida por você antes do envio (as chaves de API da IA, descritas acima, são a exceção). Essa senha não é enviada, armazenada ou conhecida por nós — apenas você tem acesso a ela.</p>
@@ -39,7 +40,7 @@
 <ul>
   <li><strong>Câmera:</strong> usada apenas quando você opta por escanear documentos, ler QR codes ou tirar uma foto/comprovante dentro do app. As imagens e leituras ficam salvas somente no seu aparelho.</li>
   <li><strong>Notificações:</strong> usada para lembretes de contas, vencimentos e para avisar quando um backup automático configurado por você falha ou precisa da sua atenção (por exemplo, pasta indisponível ou autorização do Google expirada).</li>
-  <li><strong>Internet e estado da rede:</strong> usadas para o recurso opcional de backup no Google Drive, para o recurso opcional de inteligência artificial (seção 6), para abrir esta política e os termos a partir do aplicativo e para o servidor de compartilhamento pela rede local (seção 5), que só funciona quando você o liga.</li>
+  <li><strong>Internet e estado da rede:</strong> usadas para o recurso opcional de backup no Google Drive, para o recurso opcional de inteligência artificial (seção 6), para abrir esta política e os termos a partir do aplicativo, para o servidor de compartilhamento pela rede local (seção 5), que só funciona quando você o liga, e para as páginas HTML abertas no aplicativo apenas se você ligar a opção de internet para HTML (seção 7).</li>
   <li><strong>Serviço em primeiro plano (sincronização de dados):</strong> usado apenas para manter o servidor de compartilhamento ligado, com uma notificação fixa visível, enquanto você o estiver usando.</li>
   <li><strong>Contas do dispositivo:</strong> usada para permitir que você selecione a conta Google ao conectar o backup.</li>
 </ul>
@@ -76,16 +77,24 @@
   <li>Evite escrever na frase informações sensíveis, como senhas ou números de documentos e cartões.</li>
 </ul>
 
-<h2>7. Compartilhamento de dados</h2>
-<p>Não compartilhamos, vendemos ou alugamos dados pessoais a terceiros. Os dados que saem do dispositivo são apenas: os backups opcionais enviados pelo próprio usuário à sua própria conta do Google Drive, usando a API oficial do Google; as frases e os anexos enviados ao provedor de IA escolhido pelo usuário (seção 6); e os arquivos que o próprio usuário decide compartilhar, seja por outro aplicativo ou pelo servidor de compartilhamento na rede local descrito na seção 5.</p>
+<h2>7. Visualização de páginas HTML</h2>
+<p>O aplicativo pode abrir, no seu próprio visualizador, páginas HTML que você importou ou que a IA criou a seu pedido. Por padrão, essas páginas abrem com o JavaScript e a internet <strong>desligados</strong>: elas não executam código nem carregam nada da internet. Em Mais &gt; Opções &gt; Opções avançadas você pode ligar o JavaScript, ligar a internet e definir o tamanho máximo da página (de 1 a 20 MB; o padrão é 3 MB). Os botões Scripts e Internet, na própria página, mudam isso apenas para aquela abertura.</p>
+<ul>
+  <li>Com a internet ligada, a página pode carregar imagens, fontes, estilos e scripts de endereços externos e, se tiver JavaScript, pode enviar dados para a internet por conta própria. O aplicativo não controla o que uma página de terceiros faz. Ligue essas opções somente para páginas em que você confia.</li>
+  <li>O aplicativo não envia o conteúdo dessas páginas a ninguém. Ele também não oferece à página nenhuma ponte com o aplicativo e bloqueia o acesso da página aos arquivos e aos dados do aparelho.</li>
+  <li>Links dentro da página abrem no navegador do aparelho, fora do aplicativo.</li>
+</ul>
 
-<h2>8. Seus direitos</h2>
+<h2>8. Compartilhamento de dados</h2>
+<p>Não compartilhamos, vendemos ou alugamos dados pessoais a terceiros. Os dados que saem do dispositivo são apenas: os backups opcionais enviados pelo próprio usuário à sua própria conta do Google Drive, usando a API oficial do Google; as frases e os anexos enviados ao provedor de IA escolhido pelo usuário (seção 6); e os arquivos que o próprio usuário decide compartilhar, seja por outro aplicativo ou pelo servidor de compartilhamento na rede local descrito na seção 5. Se você ligar a internet para páginas HTML (seção 7), é a própria página aberta que decide o que carregar ou enviar; o aplicativo não envia o conteúdo dela.</p>
+
+<h2>9. Seus direitos</h2>
 <p>Você pode, a qualquer momento: excluir seus dados locais desinstalando o aplicativo; excluir backups na nuvem apagando os arquivos e as subpastas dentro da pasta "MF Pro Backups" do seu Google Drive (inclusive o arquivo da subpasta "Chaves"); e revogar o acesso do MF Pro à sua conta Google a qualquer momento em <a href="https://myaccount.google.com/permissions" target="_blank">myaccount.google.com/permissions</a>.</p>
 
-<h2>9. Alterações nesta política</h2>
+<h2>10. Alterações nesta política</h2>
 <p>Podemos atualizar esta Política de Privacidade periodicamente. A data da última atualização estará sempre indicada no topo desta página.</p>
 
-<h2>10. Contato</h2>
+<h2>11. Contato</h2>
 <p>Em caso de dúvidas sobre esta Política de Privacidade, entre em contato pelo e-mail: <a href="mailto:edson27041999.1@gmail.com">edson27041999.1@gmail.com</a></p>
 
 <footer>MF Pro &copy; 2026</footer>
