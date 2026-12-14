@@ -21,6 +21,7 @@
 <h2>1. Dados que coletamos</h2>
 <p>O MF Pro foi criado para funcionar, por padrão, de forma totalmente local no seu dispositivo, sem nenhum servidor nosso. As informações financeiras, notas, arquivos e demais dados que você cadastra são armazenados localmente no seu aparelho, dentro do banco de dados do próprio aplicativo.</p>
 <p>Não coletamos, vendemos ou compartilhamos seus dados pessoais ou financeiros com terceiros. Não utilizamos bibliotecas de publicidade ou de rastreamento de terceiros.</p>
+<p>O nome que você digita no perfil (Mais → Opções → Recursos do app), usado na saudação do aplicativo, fica salvo apenas no seu aparelho.</p>
 
 <h2>2. Integração com o Google Drive</h2>
 <p>O MF Pro oferece, de forma opcional, um recurso de backup na nuvem usando sua própria conta do Google Drive. Ao ativar esse recurso, você autoriza o aplicativo a usar o escopo <code>drive.file</code> do Google, que permite ao MF Pro:</p>
@@ -52,6 +53,8 @@
 <p>Ao conectar sua conta Google, o aplicativo verifica se já existe um backup salvo na pasta "MF Pro Backups". Se existir e o aparelho ainda não tiver nenhum dado seu, o backup é restaurado automaticamente, usando a senha de backup que você já cadastrou no app. Se o aparelho já tiver dados, nada é substituído sem a sua ação: o aplicativo apenas avisa que há um backup disponível e você decide se quer restaurá-lo. Essa restauração automática pode ser desativada a qualquer momento nas opções de backup dentro do aplicativo.</p>
 <p>Antes de restaurar qualquer backup, o aplicativo confere se o arquivo é válido e se a senha está correta, para não apagar seus dados locais por causa de um arquivo incompleto ou de uma senha errada.</p>
 <p>No backup automático diário em pasta do aparelho, o aplicativo mantém apenas os 7 arquivos mais recentes criados por ele e apaga os mais antigos dessa mesma pasta. Na nuvem, se uma parte nova do backup for muito menor que a anterior, o aplicativo guarda uma cópia da anterior na mesma subpasta (arquivo com final ".previous") antes de substituí-la. Backups antigos de arquivo único ("mfpro-latest.mfcbackup" e "mfpro-previous.mfcbackup") continuam podendo ser restaurados e não são apagados automaticamente. Você pode apagar esses arquivos a qualquer momento.</p>
+
+<p><strong>Capturas de tela na aba Senhas:</strong> por padrão, o aplicativo bloqueia prints e gravação de tela na aba Senhas e nos cards do Cofre, e também esconde a prévia do aplicativo na lista de apps recentes. Em Mais → Opções → Segurança, o interruptor "Permitir print da aba Senhas" (desligado por padrão) retira essa proteção. Com ele ligado, o print e a gravação funcionam e a prévia aparece nos apps recentes; essa escolha é sua e vale só neste aparelho.</p>
 
 <h2>5. Servidor de compartilhamento pela rede local</h2>
 <p>Ao compartilhar arquivos, você pode escolher a opção "Servidor na rede". Nesse caso, o aplicativo liga temporariamente um pequeno servidor no seu próprio celular e mostra um QR code com um link. Quem estiver conectado à mesma rede Wi-Fi (ou ao seu ponto de acesso) e tiver esse link ou QR code consegue baixar os arquivos escolhidos por você pelo navegador e, no caso de PDF e imagens, também abri-los e imprimi-los pelo próprio navegador. Importante:</p>
@@ -86,6 +89,8 @@
   <li>Com a internet ligada, a página pode carregar imagens, fontes, estilos e scripts de endereços externos e, se tiver JavaScript, pode enviar dados para a internet por conta própria. O aplicativo não controla o que uma página de terceiros faz. Ligue essas opções somente para páginas em que você confia.</li>
   <li>O aplicativo não envia o conteúdo dessas páginas a ninguém. Ele também não oferece à página nenhuma ponte com o aplicativo e bloqueia o acesso da página aos arquivos e aos dados do aparelho.</li>
   <li>Links dentro da página abrem no navegador do aparelho, fora do aplicativo.</li>
+  <li>Em Opções avançadas há o interruptor "Permitir que as páginas HTML salvem dados" (desligado por padrão, e só vale com o JavaScript ligado). Ligado, cada página pode guardar no aparelho o que você marcar nela (por exemplo, o progresso de uma leitura) e mostrar de novo na próxima abertura. Os dados de cada página ficam separados dos de outras páginas, e o aplicativo mantém uma cópia deles em arquivo privado do app.</li>
+  <li>Esses dados não saem do aparelho, a menos que você ligue o interruptor "Incluir os dados das páginas no backup" (também desligado por padrão). Aí eles entram nos seus backups, na nuvem (na sua própria conta do Google Drive) e em arquivo, protegidos pela senha do backup se você usar uma, e voltam na restauração. Desinstalar o aplicativo ou limpar os dados dele apaga os dados salvos no aparelho.</li>
 </ul>
 
 <h2>8. Compartilhamento de dados</h2>
