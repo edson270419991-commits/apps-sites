@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidade · DK Divulgações</title>
+<meta name="description" content="Como o app DK Divulgações trata seus dados.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<nav><a class="marca" href="index.html">DK Divulgações</a><a href="index.html">Início</a><a href="privacidade.html" aria-current="page">Política de privacidade</a><a href="termos.html">Termos de serviço</a></nav>
+<main class="card">
+<h1>Política de privacidade</h1>
+<p class="sub">Última atualização: 20 de dezembro de 2026</p>
+
+<p>Esta política explica como o aplicativo <strong>DK Divulgações</strong> (pacote <code>br.com.dkdivulgacoes.app</code>, "o app") trata as informações de quem o usa. O app foi feito para criar textos e áudios de divulgação de lojas com ajuda de inteligência artificial.</p>
+
+<h2>1. Resumo</h2>
+<ul>
+<li>O app não tem servidor próprio e não recolhe seus dados para o desenvolvedor.</li>
+<li>Não há anúncios, rastreamento, análise de uso nem venda de dados.</li>
+<li>O que você digita é enviado só aos provedores de IA e de voz que você escolher, usando a sua própria chave de API.</li>
+<li>Se você conectar o Google Drive, o app só acessa os arquivos que ele mesmo criar no seu Drive, onde pode guardar um backup das suas configurações, conversas e chaves.</li>
+</ul>
+
+<h2>2. Informações que o app usa</h2>
+<ul>
+<li><strong>Textos de divulgação:</strong> o que você escreve no chat e os textos gerados pela IA.</li>
+<li><strong>Chaves de API:</strong> as chaves que você cadastra para os provedores de IA e de voz.</li>
+<li><strong>Configurações:</strong> provedor, modelo e voz escolhidos.</li>
+<li><strong>Conversas:</strong> o histórico do chat com a IA e o texto que vai virar áudio.</li>
+<li><strong>Áudios MP3:</strong> os arquivos gerados a partir dos seus textos.</li>
+<li><strong>Conta Google (opcional):</strong> se você conectar o Google Drive, o app recebe o e-mail da sua conta Google, usado só para mostrar no app qual conta está conectada, e uma autorização para salvar arquivos no seu Drive. O e-mail não é enviado a nenhum outro lugar.</li>
+</ul>
+
+<h2>3. Onde as informações ficam</h2>
+<p>As configurações e as chaves de API ficam guardadas apenas no armazenamento local do seu aparelho, e só se você marcar a opção para lembrá-las. Os áudios ficam no aparelho até você salvá-los (na pasta Documentos/DK Divulgações do celular), compartilhá-los ou enviá-los ao Google Drive. O desenvolvedor não recebe nem guarda cópia de nada disso.</p>
+<p>Se você conectar o Google Drive, o app pode guardar um backup no <strong>seu próprio Drive</strong>, no arquivo <code>dk-divulgacoes-dados.json</code> dentro da pasta "DK Divulgações". Esse backup tem as configurações, a conversa, o texto do áudio e, <strong>por padrão, também as chaves de API</strong>, para que você possa restaurar tudo em outro aparelho. Você pode desligar a opção de incluir as chaves e escolher quando o backup acontece (manual, diário, ao abrir ou ao fechar o app) nas Configurações. Os MP3 que você mandar salvar também vão para essa pasta.</p>
+
+<h2>4. Com quem as informações são compartilhadas</h2>
+<p>Para funcionar, o app envia dados direto do seu aparelho para os serviços que você escolher:</p>
+<ul>
+<li><strong>Provedores de IA de texto</strong> (por exemplo Anthropic/Claude, OpenAI/GPT, Google Gemini, OpenRouter, DeepSeek, Groq ou outro compatível): recebem o texto do chat e a sua chave.</li>
+<li><strong>Provedores de voz</strong> (por exemplo ElevenLabs, Google Cloud Text-to-Speech, OpenAI): recebem o texto a ser narrado e a sua chave.</li>
+<li><strong>Google Drive</strong>, se você conectar: recebe os backups e os MP3 que você mandar salvar, na sua própria conta.</li>
+</ul>
+<p>Cada um desses serviços trata os dados conforme a sua própria política de privacidade, que você aceitou ao criar a conta e a chave neles. Recomendamos ler essas políticas. O app não compartilha dados com mais ninguém.</p>
+
+<h2>5. Dados do Google (Google Drive)</h2>
+<p>Quando você conecta o Google Drive, o app pede apenas a permissão para criar arquivos e acessar os arquivos criados por ele (escopo <code>drive.file</code>) e para ver o e-mail da conta (escopo <code>userinfo.email</code>). Ele não lê, não lista e não altera outros arquivos do seu Drive.</p>
+<p>Esses dados são usados só para guardar e restaurar o backup do app (configurações, conversa, texto do áudio e, se a opção estiver ligada, as chaves de API) e para salvar os áudios que você criou. Eles não são enviados ao desenvolvedor, não são usados para publicidade, não são vendidos e não são usados para treinar modelos de inteligência artificial.</p>
+<p>O uso e a transferência de informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de dados do usuário dos serviços de API do Google</a>, incluindo os requisitos de uso limitado (Limited Use).</p>
+<p>Você pode tirar o acesso do app a qualquer momento em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+<h2>6. Permissões do aparelho</h2>
+<p>O app usa a permissão de acesso à internet para falar com os provedores escolhidos. Em celulares com Android 10 ou mais antigo, ele também pede acesso ao armazenamento, só para salvar o MP3 na pasta Documentos/DK Divulgações. Quando você compartilha ou salva um áudio, o Android abre a tela de compartilhamento e só envia o arquivo para onde você escolher.</p>
+
+<p><strong>Bloqueio do app (opcional, desligado por padrão):</strong> se você ligar o bloqueio, o app pede a sua digital, rosto ou o bloqueio de tela do celular ao abrir. Essa verificação é feita pelo próprio Android: o app só recebe a resposta "liberado" ou "não liberado" e nunca tem acesso aos seus dados biométricos.</p>
+
+<h2>7. Como apagar seus dados</h2>
+<ul>
+<li>Desmarque a opção de lembrar configurações, ou limpe os dados do app nas configurações do Android, para apagar as chaves e configurações salvas.</li>
+<li>Desinstale o app para remover tudo o que ele guardou no aparelho. Os MP3 salvos em Documentos/DK Divulgações ficam até você apagá-los.</li>
+<li>Para tirar as chaves do backup, desligue a opção de incluir as chaves nas Configurações e faça um novo backup.</li>
+<li>Apague a pasta "DK Divulgações" e os arquivos criados pelo app direto no seu Google Drive e retire o acesso em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+<li>Os dados enviados aos provedores de IA e de voz podem ser apagados conforme as regras de cada provedor, na sua conta neles.</li>
+</ul>
+
+<h2>8. Segurança</h2>
+<p>Toda a comunicação com os provedores e com o Google é feita por conexão criptografada (HTTPS). Mantenha seu aparelho e sua conta Google protegidos com senha e verificação em duas etapas, porque as chaves salvas ficam neles. Quem tiver acesso ao seu Drive pode ver o arquivo de backup; se não quiser esse risco, desligue a opção de incluir as chaves.</p>
+
+<h2>9. Crianças</h2>
+<p>O app é uma ferramenta de trabalho para lojistas e não é destinado a menores de 18 anos.</p>
+
+<h2>10. Lei Geral de Proteção de Dados (LGPD)</h2>
+<p>Você tem os direitos previstos na Lei nº 13.709/2018, como saber quais dados são tratados, corrigi-los e pedir que sejam apagados. Como o desenvolvedor não guarda seus dados, quase tudo pode ser feito por você mesmo no aparelho, conforme o item 7. Para qualquer dúvida, use o contato abaixo.</p>
+
+<h2>11. Mudanças nesta política</h2>
+<p>Esta política pode ser atualizada quando o app mudar. A data no topo mostra a última versão.</p>
+
+<h2>12. Contato</h2>
+<p>E-mail: <a href="mailto:edson27041999.1@gmail.com">edson27041999.1@gmail.com</a></p>
+</main>
+<footer>© 2026 DK Divulgações · <a href="privacidade.html">Privacidade</a> · <a href="termos.html">Termos</a> · Contato: <a href="mailto:edson27041999.1@gmail.com">edson27041999.1@gmail.com</a></footer>
+</div></body></html>
