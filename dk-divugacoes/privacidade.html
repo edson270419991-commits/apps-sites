@@ -12,7 +12,7 @@
 <nav><a class="marca" href="index.html">DK Divulgações</a><a href="index.html">Início</a><a href="privacidade.html" aria-current="page">Política de privacidade</a><a href="termos.html">Termos de serviço</a></nav>
 <main class="card">
 <h1>Política de privacidade</h1>
-<p class="sub">Última atualização: 20 de dezembro de 2026</p>
+<p class="sub">Última atualização: 20 de dezembro de 2026 (versão 2)</p>
 
 <p>Esta política explica como o aplicativo <strong>DK Divulgações</strong> (pacote <code>br.com.dkdivulgacoes.app</code>, "o app") trata as informações de quem o usa. O app foi feito para criar textos e áudios de divulgação de lojas com ajuda de inteligência artificial.</p>
 
@@ -35,8 +35,8 @@
 </ul>
 
 <h2>3. Onde as informações ficam</h2>
-<p>As configurações e as chaves de API ficam guardadas apenas no armazenamento local do seu aparelho, e só se você marcar a opção para lembrá-las. Os áudios ficam no aparelho até você salvá-los (na pasta Documentos/DK Divulgações do celular), compartilhá-los ou enviá-los ao Google Drive. O desenvolvedor não recebe nem guarda cópia de nada disso.</p>
-<p>Se você conectar o Google Drive, o app pode guardar um backup no <strong>seu próprio Drive</strong>, no arquivo <code>dk-divulgacoes-dados.json</code> dentro da pasta "DK Divulgações". Esse backup tem as configurações, a conversa, o texto do áudio e, <strong>por padrão, também as chaves de API</strong>, para que você possa restaurar tudo em outro aparelho. Você pode desligar a opção de incluir as chaves e escolher quando o backup acontece (manual, diário, ao abrir ou ao fechar o app) nas Configurações. Os MP3 que você mandar salvar também vão para essa pasta.</p>
+<p>As configurações e as chaves de API ficam guardadas no armazenamento local do seu aparelho, para você não precisar colá-las toda vez. A opção "Lembrar configurações e chaves neste aparelho" vem <strong>ligada por padrão</strong>, em Configurações &gt; Geral; se você desligá-la, as chaves deixam de ser guardadas e são apagadas do aparelho. Os áudios ficam no aparelho até você salvá-los (na pasta Documentos/DK Divulgações do celular), compartilhá-los ou enviá-los ao Google Drive. O desenvolvedor não recebe nem guarda cópia de nada disso.</p>
+<p>Se você conectar o Google Drive, o app pode guardar um backup no <strong>seu próprio Drive</strong>, no arquivo <code>dk-divulgacoes-dados.json</code> dentro da pasta "DK Divulgações". Esse backup tem as configurações, a conversa, o texto do áudio e, <strong>por padrão, também as chaves de API</strong>, para que você possa restaurar tudo em outro aparelho. Você pode desligar a opção de incluir as chaves e escolher quando o backup acontece (manual, diário, ao abrir ou ao fechar o app) em Configurações &gt; Drive. Os MP3 que você mandar salvar também vão para essa pasta.</p>
 
 <h2>4. Com quem as informações são compartilhadas</h2>
 <p>Para funcionar, o app envia dados direto do seu aparelho para os serviços que você escolher:</p>
@@ -48,6 +48,7 @@
 <p>Cada um desses serviços trata os dados conforme a sua própria política de privacidade, que você aceitou ao criar a conta e a chave neles. Recomendamos ler essas políticas. O app não compartilha dados com mais ninguém.</p>
 
 <h2>5. Dados do Google (Google Drive)</h2>
+<p>A conexão é feita pela tela de login do próprio Google no Android: você escolhe a conta e autoriza. O app recebe um token de acesso temporário e nunca vê a sua senha do Google.</p>
 <p>Quando você conecta o Google Drive, o app pede apenas a permissão para criar arquivos e acessar os arquivos criados por ele (escopo <code>drive.file</code>) e para ver o e-mail da conta (escopo <code>userinfo.email</code>). Ele não lê, não lista e não altera outros arquivos do seu Drive.</p>
 <p>Esses dados são usados só para guardar e restaurar o backup do app (configurações, conversa, texto do áudio e, se a opção estiver ligada, as chaves de API) e para salvar os áudios que você criou. Eles não são enviados ao desenvolvedor, não são usados para publicidade, não são vendidos e não são usados para treinar modelos de inteligência artificial.</p>
 <p>O uso e a transferência de informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de dados do usuário dos serviços de API do Google</a>, incluindo os requisitos de uso limitado (Limited Use).</p>
@@ -60,9 +61,9 @@
 
 <h2>7. Como apagar seus dados</h2>
 <ul>
-<li>Desmarque a opção de lembrar configurações, ou limpe os dados do app nas configurações do Android, para apagar as chaves e configurações salvas.</li>
+<li>Desligue a opção "Lembrar configurações e chaves neste aparelho" (Configurações &gt; Geral), ou limpe os dados do app nas configurações do Android, para apagar as chaves e configurações salvas.</li>
 <li>Desinstale o app para remover tudo o que ele guardou no aparelho. Os MP3 salvos em Documentos/DK Divulgações ficam até você apagá-los.</li>
-<li>Para tirar as chaves do backup, desligue a opção de incluir as chaves nas Configurações e faça um novo backup.</li>
+<li>Para tirar as chaves do backup, desligue a opção de incluir as chaves em Configurações &gt; Drive e faça um novo backup.</li>
 <li>Apague a pasta "DK Divulgações" e os arquivos criados pelo app direto no seu Google Drive e retire o acesso em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
 <li>Os dados enviados aos provedores de IA e de voz podem ser apagados conforme as regras de cada provedor, na sua conta neles.</li>
 </ul>
