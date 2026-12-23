@@ -12,7 +12,7 @@
 <nav><a class="marca" href="index.html">DK Divulgações</a><a href="index.html">Início</a><a href="privacidade.html" aria-current="page">Política de privacidade</a><a href="termos.html">Termos de serviço</a></nav>
 <main class="card">
 <h1>Política de privacidade</h1>
-<p class="sub">Última atualização: 21 de dezembro de 2026 (versão 4)</p>
+<p class="sub">Última atualização: 23 de dezembro de 2026 (versão 7)</p>
 
 <p>Esta política explica como o aplicativo <strong>DK Divulgações</strong> (pacote <code>br.com.dkdivulgacoes.app</code>, "o app") trata as informações de quem o usa. O app foi feito para criar textos e áudios de divulgação de lojas com ajuda de inteligência artificial.</p>
 
@@ -20,43 +20,48 @@
 <ul>
 <li>O app não tem servidor próprio e não recolhe seus dados para o desenvolvedor.</li>
 <li>Não há anúncios, rastreamento, análise de uso nem venda de dados.</li>
-<li>O que você digita é enviado só aos provedores de IA e de voz que você escolher, usando a sua própria chave de API.</li>
-<li>Se você conectar o Google Drive, o app só acessa os arquivos que ele mesmo criar no seu Drive, onde pode guardar um backup das suas configurações, conversas e chaves.</li>
+<li>O que você digita e os arquivos que você anexa são enviados só aos provedores de IA e de voz que você escolher, usando a sua própria chave de API.</li>
+<li>Se você conectar o Google Drive, o app só acessa os arquivos que ele mesmo criar no seu Drive, onde pode guardar um backup das suas configurações, conversas e chaves e uma cópia dos áudios que você gerar.</li>
 </ul>
 
 <h2>2. Informações que o app usa</h2>
 <ul>
 <li><strong>Textos de divulgação:</strong> o que você escreve no chat e os textos gerados pela IA.</li>
+<li><strong>Anexos (opcional):</strong> fotos, PDF, áudios, vídeos, documentos do Word e textos que você escolher no botão de anexar ou mandar de outro app (como o WhatsApp) pelo botão Compartilhar.</li>
 <li><strong>Chaves de API:</strong> as chaves que você cadastra para os provedores de IA e de voz.</li>
 <li><strong>Configurações:</strong> provedor, modelo e voz escolhidos.</li>
 <li><strong>Conversas:</strong> o histórico do chat com a IA e o texto que vai virar áudio.</li>
 <li><strong>Áudios MP3:</strong> os arquivos gerados a partir dos seus textos.</li>
-<li><strong>Histórico de áudios:</strong> os últimos MP3 gerados, com a data, a voz e o começo do texto, para você ouvir e enviar de novo.</li>
+<li><strong>Histórico de áudios:</strong> os MP3 gerados, com a data, a voz e o texto, para você ouvir e enviar de novo.</li>
 <li><strong>Aparência:</strong> o tema (claro, escuro ou igual ao celular) e o tamanho da letra.</li>
 <li><strong>Fundo sonoro (opcional):</strong> um arquivo de áudio (MP3, M4A, WAV, OGG e outros) que você mesmo escolhe nos arquivos do celular para tocar por baixo da voz.</li>
 <li><strong>Conta Google (opcional):</strong> se você conectar o Google Drive, o app recebe o e-mail da sua conta Google, usado só para mostrar no app qual conta está conectada, e uma autorização para salvar arquivos no seu Drive. O e-mail não é enviado a nenhum outro lugar.</li>
 </ul>
 
 <h2>3. Onde as informações ficam</h2>
-<p>As configurações e as chaves de API ficam guardadas no armazenamento local do seu aparelho, para você não precisar colá-las toda vez. A opção "Lembrar configurações e chaves neste aparelho" vem <strong>ligada por padrão</strong>, em Configurações (engrenagem no topo) &gt; Geral; se você desligá-la, as chaves deixam de ser guardadas e são apagadas do aparelho. Os áudios ficam no aparelho até você salvá-los (na pasta Documentos/DK Divulgações do celular), compartilhá-los ou enviá-los ao Google Drive. O desenvolvedor não recebe nem guarda cópia de nada disso.</p>
-<p>O <strong>histórico de áudios</strong> guarda os 30 MP3 mais recentes num banco de dados interno do app, só neste aparelho. Ele não entra no backup do Google Drive e não é enviado a ninguém. Você pode apagar um áudio ou todos de uma vez no quadro "Áudios gerados", na aba Áudio. O tema e o tamanho da letra também ficam só no aparelho.</p>
-<p>A <strong>prévia ao vivo</strong> usa a mesma voz que o provedor gerou para o seu texto; a mistura com o fundo sonoro, a velocidade e os volumes são feitos no próprio celular, e ao gerar o MP3 o app reaproveita essa voz em vez de pedir de novo ao provedor.</p>
-<p>O fundo sonoro é lido só no momento em que você o escolhe, e a mistura com a voz, o volume e a velocidade são feitos no próprio celular. Esse arquivo não é enviado a nenhum provedor, nem ao Google Drive, nem ao desenvolvedor; ele só passa a fazer parte do MP3 final que você gerar. O app só tem acesso ao arquivo que você escolher na tela de seleção do Android.</p>
-<p>Se você conectar o Google Drive, o app pode guardar um backup no <strong>seu próprio Drive</strong>, no arquivo <code>dk-divulgacoes-dados.json</code> dentro da pasta "DK Divulgações". Esse backup tem as configurações, a conversa, o texto do áudio e, <strong>por padrão, também as chaves de API</strong>, para que você possa restaurar tudo em outro aparelho. Ao conectar o Drive num celular novo, o app encontra o backup e pergunta se você quer restaurá-lo. Você pode desligar a opção de incluir as chaves e escolher quando o backup acontece (manual, diário, ao abrir ou ao fechar o app) em Configurações &gt; Drive. Os MP3 que você mandar salvar também vão para essa pasta.</p>
+<p>As configurações e as chaves de API ficam guardadas no armazenamento local do seu aparelho, para você não precisar colá-las toda vez. A opção "Lembrar configurações e chaves neste aparelho" vem <strong>ligada por padrão</strong>, em Configurações (engrenagem no topo) &gt; Geral; se você desligá-la, as chaves deixam de ser guardadas e são apagadas do aparelho. Os áudios ficam no aparelho; você pode salvá-los na pasta Documentos/DK Divulgações do celular ou compartilhá-los e, se o Google Drive estiver conectado, uma cópia vai para o seu Drive. O desenvolvedor não recebe nem guarda cópia de nada disso.</p>
+<p>O <strong>histórico de áudios</strong> guarda os MP3 gerados num banco de dados interno do app, sem limite de quantidade: eles ficam no aparelho até você apagar. Você pode apagar um áudio ou todos de uma vez em Áudio &gt; Áudios gerados &gt; No celular.</p>
+<p><strong>Áudios na nuvem:</strong> se você conectar o Google Drive, cada MP3 novo é enviado sozinho para a subpasta "Áudios", dentro da pasta "DK Divulgações", do <strong>seu próprio Drive</strong>, num arquivo separado do backup, junto com o texto, a voz e a data dele, para você poder baixá-lo de novo, até em outro celular. Esse envio vem <strong>ligado por padrão</strong> e pode ser desligado em Configurações &gt; Drive ("Enviar cada áudio novo para a nuvem"). Apagar um áudio no celular não apaga a cópia do Drive, que fica lá até você apagar. Sem o Drive conectado, os áudios não são enviados.</p>
+<p> O tema e o tamanho da letra também ficam só no aparelho.</p>
+<p>Os <strong>anexos</strong> são usados só para o que você pedir. Fotos (reduzidas no celular) e PDF vão para o provedor de IA de texto quando você toca em Melhorar, e são reenviados a ele enquanto a conversa continuar, para a IA lembrar deles. Áudios e vídeos vão para um provedor de transcrição quando você toca em Transcrever, ou em Melhorar com eles anexados; se você tocar em "Usar de fundo", não saem do celular. Arquivos do Word e de texto são lidos no celular e o conteúdo entra na caixa de escrever. O app recebe apenas o que você escolher ou compartilhar, e não abre as suas conversas do WhatsApp nem a sua galeria. Os arquivos recebidos de outros apps passam por uma pasta temporária do app; as cópias com mais de uma hora são apagadas no próximo compartilhamento. O arquivo anexado não entra no backup do Drive, só o nome dele e o texto da conversa.</p>
+<p>A <strong>prévia ao vivo</strong> usa a mesma voz que o provedor gerou para o seu texto; a mistura com o fundo sonoro, a velocidade e os volumes são feitos no próprio celular, e ao gerar o MP3 o app reaproveita essa voz em vez de pedir de novo ao provedor. As vozes das últimas 4 prévias (botões F1 a F4) ficam guardadas só no celular, junto com o texto delas, e não vão para o backup do Drive.</p>
+<p>O fundo sonoro é lido só no momento em que você o escolhe, e a mistura com a voz, o volume e a velocidade são feitos no próprio celular. Uma cópia fica guardada só neste aparelho, para você usar de novo, até tocar em "Remover fundo" ou limpar os dados do app. Esse arquivo não é enviado a nenhum provedor, nem ao Google Drive, nem ao desenvolvedor; ele só passa a fazer parte do MP3 final que você gerar. O app só tem acesso ao arquivo que você escolher na tela de seleção do Android.</p>
+<p>Se você conectar o Google Drive, o app pode guardar um backup no <strong>seu próprio Drive</strong>, no arquivo <code>dk-divulgacoes-dados.json</code> dentro da pasta "DK Divulgações". Esse backup tem as configurações, a conversa, o texto do áudio e, <strong>por padrão, também as chaves de API</strong>, para que você possa restaurar tudo em outro aparelho. Ao conectar o Drive num celular novo, o app encontra o backup e pergunta se você quer restaurá-lo. Você pode desligar a opção de incluir as chaves e escolher quando o backup acontece (manual, diário, ao abrir ou ao fechar o app) em Configurações &gt; Drive. Os áudios vão para a subpasta "Áudios", em arquivos separados.</p>
 
 <h2>4. Com quem as informações são compartilhadas</h2>
 <p>Para funcionar, o app envia dados direto do seu aparelho para os serviços que você escolher:</p>
 <ul>
-<li><strong>Provedores de IA de texto</strong> (por exemplo Anthropic/Claude, OpenAI/GPT, Google Gemini, OpenRouter, DeepSeek, Groq ou outro compatível): recebem o texto do chat e a sua chave.</li>
+<li><strong>Provedores de IA de texto</strong> (por exemplo Anthropic/Claude, OpenAI/GPT, Google Gemini, OpenRouter, DeepSeek, Groq ou outro compatível): recebem o texto do chat, as fotos e os PDF que você anexar e a sua chave.</li>
 <li><strong>Provedores de voz</strong> (por exemplo ElevenLabs, Google Cloud Text-to-Speech, OpenAI): recebem o texto a ser narrado e a sua chave.</li>
-<li><strong>Google Drive</strong>, se você conectar: recebe os backups e os MP3 que você mandar salvar, na sua própria conta.</li>
+<li><strong>Provedores de transcrição</strong> (ElevenLabs, OpenAI ou Google Gemini, conforme as chaves que você cadastrou; se um falhar, o app tenta o próximo): recebem o áudio ou vídeo que você mandar transcrever e a sua chave.</li>
+<li><strong>Google Drive</strong>, se você conectar: recebe os backups e os MP3 gerados (sozinho, se o envio estiver ligado, ou quando você mandar), com o texto de cada um, na sua própria conta.</li>
 </ul>
 <p>Cada um desses serviços trata os dados conforme a sua própria política de privacidade, que você aceitou ao criar a conta e a chave neles. Recomendamos ler essas políticas. O app não compartilha dados com mais ninguém.</p>
 
 <h2>5. Dados do Google (Google Drive)</h2>
 <p>A conexão é feita pela tela de login do próprio Google no Android: você escolhe a conta e autoriza. O app recebe um token de acesso temporário e nunca vê a sua senha do Google.</p>
 <p>Quando você conecta o Google Drive, o app pede apenas a permissão para criar arquivos e acessar os arquivos criados por ele (escopo <code>drive.file</code>) e para ver o e-mail da conta (escopo <code>userinfo.email</code>). Ele não lê, não lista e não altera outros arquivos do seu Drive.</p>
-<p>Esses dados são usados só para guardar e restaurar o backup do app (configurações, conversa, texto do áudio e, se a opção estiver ligada, as chaves de API) e para salvar os áudios que você criou. Eles não são enviados ao desenvolvedor, não são usados para publicidade, não são vendidos e não são usados para treinar modelos de inteligência artificial.</p>
+<p>Esses dados são usados só para guardar e restaurar o backup do app (configurações, conversa, texto do áudio e, se a opção estiver ligada, as chaves de API) e para salvar, listar, baixar e apagar os áudios que você criou. Eles não são enviados ao desenvolvedor, não são usados para publicidade, não são vendidos e não são usados para treinar modelos de inteligência artificial.</p>
 <p>O uso e a transferência de informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de dados do usuário dos serviços de API do Google</a>, incluindo os requisitos de uso limitado (Limited Use).</p>
 <p>Você pode tirar o acesso do app a qualquer momento em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
 
@@ -68,7 +73,7 @@
 <h2>7. Como apagar seus dados</h2>
 <ul>
 <li>Desligue a opção "Lembrar configurações e chaves neste aparelho" (Configurações &gt; Geral), ou limpe os dados do app nas configurações do Android, para apagar as chaves e configurações salvas.</li>
-<li>Apague os áudios do histórico no quadro "Áudios gerados" (um por um ou "Apagar todos").</li>
+<li>Apague os áudios do histórico em Áudios gerados &gt; No celular (um por um, os marcados ou todos). Para apagar as cópias da nuvem, use a lixeira em Áudios gerados &gt; Na nuvem: elas vão para a lixeira do seu Google Drive, que o Google esvazia depois de 30 dias.</li>
 <li>Desinstale o app para remover tudo o que ele guardou no aparelho. Os MP3 salvos em Documentos/DK Divulgações ficam até você apagá-los.</li>
 <li>Para tirar as chaves do backup, desligue a opção de incluir as chaves em Configurações &gt; Drive e faça um novo backup.</li>
 <li>Apague a pasta "DK Divulgações" e os arquivos criados pelo app direto no seu Google Drive e retire o acesso em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
