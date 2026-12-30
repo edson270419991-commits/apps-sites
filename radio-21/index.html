@@ -1,1 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rádio Web Cristã: louvor, palavra e vida 24 horas</title>
+<meta name="description" content="Ouça a Rádio Web Cristã ao vivo: louvor, pregação e mensagens de fé 24 horas.">
+<meta name="theme-color" content="#0B1F55">
+<meta property="og:title" content="Rádio Web Cristã: louvor, palavra e vida 24 horas">
+<meta property="og:description" content="Ouça a Rádio Web Cristã ao vivo: louvor, pregação e mensagens de fé 24 horas.">
+<meta property="og:image" content="https://edson270419991-commits.github.io/apps-sites/radio-21/img/destaque.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="img/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="brand" href="index.html"><img src="img/icon-192.png" alt="">Rádio Web Cristã</a>
+  <nav><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos</a></nav>
+</header>
+<main>
+<section class="hero">
+  <img class="logo" src="img/logo.png" alt="Logotipo da Rádio Web Cristã" width="512" height="512">
+  <div class="tag">Louvor • Palavra • Vida</div>
+  <h1>Rádio Web Cristã</h1>
+  <p class="lead">Rádio cristã online 24 horas com os melhores louvores, a Palavra de Deus e mensagens de fé para o seu dia.</p>
 
+  <div class="player" id="player">
+    <button id="play" aria-label="Tocar a rádio">▶</button>
+    <div class="info">
+      <div class="status"><span class="dot"></span><span id="status">CLIQUE PARA OUVIR</span></div>
+      <div class="name">Rádio Web Cristã • Ao vivo</div>
+    </div>
+    <audio id="audio" preload="none"></audio>
+  </div>
+
+  <!-- Quando o app estiver público na loja, troque a linha abaixo por:
+  <a class="cta" href="https://play.google.com/store/apps/details?id=br.com.radiowebcrista">Baixe o app na Google Play</a> -->
+  <p class="muted" style="margin-top:28px">App para Android: em breve na Google Play.</p>
+</section>
+
+<section class="features">
+  <div class="card"><h3>Ao vivo 24 horas</h3><p>Programação cristã sem parar, de dia e de noite.</p></div>
+  <div class="card"><h3>Toca em segundo plano</h3><p>No app, ouça com a tela desligada e controle pela notificação.</p></div>
+  <div class="card"><h3>Timer para dormir</h3><p>Programe a rádio para desligar sozinha.</p></div>
+  <div class="card"><h3>Grátis e sem cadastro</h3><p>Não pedimos login nem dados pessoais.</p></div>
+</section>
+</main>
+
+<script>
+(function () {
+  var STREAMS = ["https://stm15.xcast.com.br:7990/stream", "https://stm15.xcast.com.br:7990/;"];
+  var audio = document.getElementById("audio"), btn = document.getElementById("play"),
+      status = document.getElementById("status"), box = document.getElementById("player"), i = 0;
+  function set(t, on) { status.textContent = t; box.classList.toggle("on", !!on); btn.textContent = on ? "❚❚" : "▶"; }
+  function start() { audio.src = STREAMS[i] + (STREAMS[i].indexOf("?") < 0 ? "?t=" : "&t=") + Date.now(); set("CONECTANDO…", false); audio.play().catch(function(){}); }
+  audio.addEventListener("playing", function () { set("AO VIVO", true); });
+  audio.addEventListener("error", function () {
+    if (!audio.getAttribute("src")) return;
+    if (i < STREAMS.length - 1) { i++; start(); } else { i = 0; set("SEM CONEXÃO. TENTE DE NOVO", false); }
+  });
+  btn.addEventListener("click", function () {
+    if (!audio.paused) { audio.pause(); audio.removeAttribute("src"); audio.load(); set("PAUSADO", false); }
+    else { i = 0; start(); }
+  });
+})();
+</script>
+<footer>
+  <div><a href="index.html">Início</a><a href="privacidade.html">Política de Privacidade</a><a href="termos.html">Termos de Uso</a></div>
+  <p>© 2026 Rádio Web Cristã. Louvor • Palavra • Vida.</p>
+</footer>
+</div>
+</body>
+</html>
