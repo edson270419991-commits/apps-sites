@@ -54,7 +54,7 @@ footer{color:var(--mut);font:.85rem system-ui,sans-serif;border-top:1px solid va
 <h2>3. Backup no Google Drive (opcional)</h2>
 <p>Se você tocar em <em>Entrar com Google</em> na aba <em>Mais</em>, o aplicativo pede dois acessos:</p>
 <ul>
-<li><strong>drive.file</strong>: permite ao aplicativo criar e ler <em>apenas os arquivos que ele mesmo criou</em> no seu Drive, dentro da pasta <code>Meu Negócio</code>: os arquivos de dados, divididos em módulos (<code>Cadastros</code>, <code>Vendas</code> por ano e mês, <code>Configurações</code>), um arquivo de índice (<code>meunegocio-indice.json</code>) e, na subpasta <code>Fotos</code>, as fotos dos produtos (<code>meunegocio-foto-….jpg</code>). O aplicativo não consegue ver nem abrir nenhum outro arquivo seu.</li>
+<li><strong>drive.file</strong>: permite ao aplicativo criar e ler <em>apenas os arquivos que ele mesmo criou</em> no seu Drive, dentro da pasta <code>Logista 21</code>: os arquivos de dados, divididos em módulos (<code>Cadastros</code>, <code>Vendas</code> por ano e mês, <code>Configurações</code>), um arquivo de índice (<code>logista21-indice.json</code>) e, na subpasta <code>Fotos</code>, as fotos dos produtos (<code>logista21-foto-….jpg</code>). O aplicativo não consegue ver nem abrir nenhum outro arquivo seu.</li>
 <li><strong>userinfo.email</strong>: usado apenas para mostrar, na tela, qual conta está conectada.</li>
 </ul>
 <p>O backup contém os dados descritos na seção 2, <strong>incluindo as fotos dos produtos</strong> (enviadas como arquivos de imagem separados, na versão reduzida que o aplicativo já guarda), e fica somente na sua conta Google. Ao restaurar o backup em um aparelho, as fotos são baixadas do seu Drive. Quando você remove um produto ou uma foto, o aplicativo apaga a foto correspondente do Drive no próximo backup. O aplicativo reenvia apenas os módulos que mudaram, e há uma opção para fazer backup e restauração somente no Wi-Fi. O envio vai direto do seu aparelho para o Google; o desenvolvedor não tem acesso a ele.</p>
@@ -91,7 +91,7 @@ footer{color:var(--mut);font:.85rem system-ui,sans-serif;border-top:1px solid va
 <h2>8. Por quanto tempo os dados ficam guardados e como apagá-los</h2>
 <ul>
 <li><strong>No aparelho</strong>: até você apagar os registros ou desinstalar o aplicativo (a desinstalação remove o banco de dados local e as fotos). Você também pode remover uma foto a qualquer momento editando o produto.</li>
-<li><strong>No Google Drive</strong>: até você excluir do seu Drive a pasta <code>Meu Negócio</code> (ou os arquivos de dados, o índice <code>meunegocio-indice.json</code> e as fotos <code>meunegocio-foto-….jpg</code>; backups antigos usavam <code>meunegocio-backup.json</code>).</li>
+<li><strong>No Google Drive</strong>: até você excluir do seu Drive a pasta <code>Logista 21</code> (ou os arquivos de dados, o índice <code>logista21-indice.json</code> e as fotos <code>logista21-foto-….jpg</code>; backups antigos usavam <code>meunegocio-backup.json</code>).</li>
 <li><strong>Acesso do aplicativo à sua conta Google</strong>: pode ser revogado a qualquer momento em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, ou tocando em <em>Sair da conta</em> no aplicativo.</li>
 </ul>
 
