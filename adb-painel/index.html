@@ -1,1 +1,53 @@
-
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADB Painel</title>
+<meta name="description" content="ADB Painel: controle seu Android pelo próprio celular usando a depuração por Wi-Fi.">
+<style>
+:root{--bg:#0b1220;--card:#16213a;--tx:#e8eefc;--mut:#9fb0d0;--ac:#00e5a0}
+@media (prefers-color-scheme: light){:root{--bg:#f4f7fb;--card:#ffffff;--tx:#14213d;--mut:#51607e;--ac:#007a57}}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--tx);line-height:1.6}
+main{max-width:760px;margin:0 auto;padding:24px 18px 60px}
+h1{font-size:1.8rem;margin:.2em 0}h2{font-size:1.15rem;margin-top:1.6em;color:var(--ac)}
+.card{background:var(--card);border-radius:14px;padding:16px 18px;margin:12px 0}
+a{color:var(--ac)}nav a{margin-right:14px}.mut{color:var(--mut);font-size:.92rem}
+code{background:rgba(127,127,127,.18);padding:1px 6px;border-radius:6px}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="index.html">Início</a><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos de Serviço</a></nav>
+<h1>ADB Painel</h1>
+<p class="mut">Controle o seu Android pelo próprio celular, sem computador.</p>
+<div class="card">
+<p>O ADB Painel usa a Depuração por Wi-Fi do Android (Android 11 ou mais) para rodar comandos ADB no próprio aparelho e em outros aparelhos da mesma rede.</p>
+</div>
+<h2>O que dá para fazer</h2>
+<div class="card">
+<ul>
+<li>Mudar resolução e DPI, com contagem de 15 segundos que desfaz sozinha.</li>
+<li>Ajustar animações, brilho, fonte, taxa de atualização e outras configurações do sistema.</li>
+<li>Ver apps instalados, desinstalar, desativar, restaurar apps do sistema e extrair APK.</li>
+<li>Monitor de bateria, temperatura e memória.</li>
+<li>Terminal, logcat, captura e gravação de tela.</li>
+<li>Macros: várias ações em sequência, com espera e repetição.</li>
+<li>Perfis, atalhos, tile nas configurações rápidas e agendamento.</li>
+<li>Sugestões de comandos com IA (opcional, com a sua própria chave): você escolhe quais aplicar.</li>
+<li>Pareamento com outros aparelhos por QR Code.</li>
+</ul>
+<p>O app <strong>não precisa de root</strong>. Só a tela opcional <strong>Root (avançado)</strong> e a opção de apagar um app do sistema usam esse acesso, em aparelhos que já têm root.</p>
+</div>
+<h2>Como começar</h2>
+<div class="card">
+<ol>
+<li>Ligue a Depuração por Wi-Fi nas opções do desenvolvedor.</li>
+<li>No app, abra a aba Conexão, toque em Parear pela notificação e digite o código de seis dígitos na barra de notificações.</li>
+<li>O app pareia e conecta sozinho. Nas próximas vezes, basta tocar em Conectar.</li>
+</ol>
+</div>
+<p class="mut">O app roda localmente e não tem servidor próprio. Veja a <a href="privacidade.html">Política de Privacidade</a> e os <a href="termos.html">Termos de Serviço</a>.</p>
+</main>
+</body>
+</html>

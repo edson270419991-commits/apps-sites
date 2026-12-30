@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade • ADB Painel</title>
+<style>
+:root{--bg:#0b1220;--card:#16213a;--tx:#e8eefc;--mut:#9fb0d0;--ac:#00e5a0}
+@media (prefers-color-scheme: light){:root{--bg:#f4f7fb;--card:#ffffff;--tx:#14213d;--mut:#51607e;--ac:#007a57}}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--tx);line-height:1.6}
+main{max-width:760px;margin:0 auto;padding:24px 18px 60px}
+h1{font-size:1.8rem;margin:.2em 0}h2{font-size:1.15rem;margin-top:1.6em;color:var(--ac)}
+.card{background:var(--card);border-radius:14px;padding:16px 18px;margin:12px 0}
+a{color:var(--ac)}nav a{margin-right:14px}.mut{color:var(--mut);font-size:.92rem}
+code{background:rgba(127,127,127,.18);padding:1px 6px;border-radius:6px}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="index.html">Início</a><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos de Serviço</a></nav>
+<h1>Política de Privacidade</h1>
+<p class="mut">Última atualização: 30 de dezembro de 2026</p>
+
+<h2>Resumo</h2>
+<div class="card"><p>O ADB Painel não tem servidor, não tem conta de usuário e não coleta dados para o desenvolvedor. Tudo o que o app guarda fica no seu aparelho.</p></div>
+
+<h2>Dados guardados no aparelho</h2>
+<div class="card">
+<ul>
+<li>Chave e certificado de pareamento ADB, criados no próprio aparelho.</li>
+<li>Perfis, macros, agendamentos, favoritos e histórico do terminal.</li>
+<li>Lista de aparelhos salvos (nome, endereço de rede local e número de série).</li>
+<li>Lista de apps removidos, lista negra de apps e histórico de mudanças, para você poder desfazer.</li>
+<li>Se você usar a tela Root (avançado), os valores originais do processador, para poder restaurar.</li>
+<li>Se você usar a IA, o provedor escolhido e a chave de API que você digitou.</li>
+</ul>
+<p>Esses dados ficam no armazenamento privado do app e saem do aparelho apenas nos casos descritos abaixo.</p>
+<p>Capturas e gravações de tela, APKs extraídos e outros arquivos que você mandar salvar ficam na pasta <code>Download/ADBPainel</code> do aparelho conectado. Outros apps com acesso aos arquivos podem ver essa pasta.</p>
+</div>
+
+<h2>Recurso de IA (opcional)</h2>
+<div class="card">
+<p>A IA só funciona se você configurar um provedor (Claude/Anthropic, OpenAI ou Gemini/Google) e a sua própria chave de API. Ao pedir sugestões, o app envia ao provedor escolhido: o texto do seu pedido, o modelo e a versão do Android do aparelho conectado. A sua chave de API vai junto, para o provedor aceitar o pedido.</p>
+<p>Os <strong>nomes dos pacotes instalados</strong> só são enviados se você ligar o Switch correspondente nas configurações de IA. Ele vem desligado. O tratamento desses dados passa a seguir a política de privacidade do provedor que você escolheu.</p>
+</div>
+
+<h2>Rede</h2>
+<div class="card">
+<p>O app usa a rede local (Wi-Fi) para descobrir e conectar aparelhos com depuração por Wi-Fi. A comunicação com o próprio aparelho ou com outro aparelho acontece diretamente entre eles. A opção Procurar na rede testa os endereços da sua rede Wi-Fi para achar aparelhos com a porta do ADB aberta. A internet é usada apenas para o recurso de IA.</p>
+</div>
+
+<h2>Permissões</h2>
+<div class="card">
+<ul>
+<li><strong>Internet e rede:</strong> descobrir aparelhos e usar a IA.</li>
+<li><strong>Listar todos os apps:</strong> mostrar os nomes reais dos apps na aba de Apps.</li>
+<li><strong>Notificações e serviço em primeiro plano:</strong> receber o código de pareamento pela barra de notificações. O serviço só roda durante o pareamento.</li>
+<li><strong>Root (opcional):</strong> usado só nas funções avançadas que pedem esse acesso, em aparelhos que já têm root.</li>
+</ul>
+</div>
+
+<h2>Compartilhamento e anúncios</h2>
+<div class="card"><p>O app não vende dados e não os envia a terceiros, fora o recurso de IA descrito acima. Não tem anúncios e não usa ferramentas de análise ou rastreamento.</p></div>
+
+<h2>Seus controles</h2>
+<div class="card"><p>Você pode apagar os dados guardados pelo app em Configurações do Android &gt; Apps &gt; ADB Painel &gt; Armazenamento &gt; Limpar dados, ou desinstalando o app. Os arquivos da pasta <code>Download/ADBPainel</code> continuam lá até você apagá-los.</p></div>
+
+<h2>Crianças</h2>
+<div class="card"><p>O app é uma ferramenta técnica e não é voltado a crianças.</p></div>
+
+<h2>Contato</h2>
+<div class="card"><p>Dúvidas sobre esta política: <a href="mailto:edson27041999.1@gmail.com">edson27041999.1@gmail.com</a>.</p></div>
+</main>
+</body>
+</html>
